@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Choose Your Tech Stack</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body id="screen3-page">
+    <div class="bg-animation"></div>
+    <header class="header" id="header">
+        <div class="header-content">
+            <a href="index.html" class="logo">Hackathon Buddy</a>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="form.html">New Idea</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <div class="container">
+        <div id="stack-choice-header">
+            <h1 class="main-title">Choose Your Tech Stack</h1>
+            <p class="section-subtitle">We've generated three potential paths for your project. The recommended option is best suited for your team's skills and a fast-paced hackathon environment.</p>
+        </div>
+        <main id="stack-options-container">
+             <div class="loading-state">
+                <h1>Architecting Solutions...</h1>
+                <p>Our solution architect AI is analyzing the best tech for your project.</p>
+            </div>
+        </main>
+        
+        <section id="fine-tuning-section" style="display: none;">
+            <div class="fine-tuning-header">
+                <h2>🎨 Fine-Tune Your Stack</h2>
+                <p>Customize the selected stack by swapping out specific technologies. Click on any alternative to switch.</p>
+            </div>
+            
+            <div class="fine-tuning-grid">
+                <div class="tuning-category">
+                    <h3>Frontend Framework</h3>
+                    <div class="current-tech-card" id="current-frontend-card" data-category="frontend">
+                        <div class="tech-badge selected-badge">Current</div>
+                        <div class="tech-name">React</div>
+                    </div>
+                    <div class="alternatives-container" id="frontend-alternatives"></div>
+                </div>
+
+                <div class="tuning-category">
+                    <h3>Backend Framework</h3>
+                    <div class="current-tech-card" id="current-backend-card" data-category="backend">
+                        <div class="tech-badge selected-badge">Current</div>
+                        <div class="tech-name">Node.js + Express</div>
+                    </div>
+                    <div class="alternatives-container" id="backend-alternatives"></div>
+                </div>
+
+                <div class="tuning-category">
+                    <h3>Database</h3>
+                    <div class="current-tech-card" id="current-database-card" data-category="database">
+                        <div class="tech-badge selected-badge">Current</div>
+                        <div class="tech-name">PostgreSQL</div>
+                    </div>
+                    <div class="alternatives-container" id="database-alternatives"></div>
+                </div>
+
+                <div class="tuning-category">
+                    <h3>Deployment Platform</h3>
+                    <div class="current-tech-card" id="current-deployment-card" data-category="deployment">
+                        <div class="tech-badge selected-badge">Current</div>
+                        <div class="tech-name">Vercel</div>
+                    </div>
+                    <div class="alternatives-container" id="deployment-alternatives"></div>
+                </div>
+
+                <div class="tuning-category">
+                    <h3>Styling Solution</h3>
+                    <div class="current-tech-card" id="current-styling-card" data-category="styling">
+                        <div class="tech-badge selected-badge">Current</div>
+                        <div class="tech-name">Tailwind CSS</div>
+                    </div>
+                    <div class="alternatives-container" id="styling-alternatives"></div>
+                </div>
+
+                <div class="tuning-category">
+                    <h3>Additional Tools</h3>
+                    <div class="current-tech-card" id="current-additional-card" data-category="additional">
+                        <div class="tech-badge optional-badge">Optional</div>
+                        <div class="tech-name">None Selected</div>
+                    </div>
+                    <div class="alternatives-container" id="additional-alternatives"></div>
+                </div>
+            </div>
+             <div class="additional-tools-adder">
+                <h4>+ Add Your Own Tools</h4>
+                <div class="adder-input-group">
+                     <label for="custom-tool-input" class="panel-label">Add a Custom Tool</label>
+                    <input type="text" id="custom-tool-input" placeholder="e.g., Auth0, Stripe" maxlength="15">
+                    <button id="add-tool-btn">Add Tool</button>
+                </div>
+                <div id="added-tools-container">
+                    </div>
+            </div>
+            <div class="customization-summary">
+                <h3>📝 Your Customizations</h3>
+                <div id="customization-list">
+                    <p class="no-changes">No changes made yet. Your selected stack is ready to go!</p>
+                </div>
+            </div>
+        </section>
+        
+        <footer id="stack-choice-footer" style="display: none;">
+            <button id="generate-roadmap-btn" class="generate-btn">Generate Final Roadmap 🚀</button>
+        </footer>
+    </div>
+    <script src="script.js" defer></script>
+    
+</body>
+</html>

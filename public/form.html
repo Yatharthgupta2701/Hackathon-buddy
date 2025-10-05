@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hackathon Buddy - Generator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body id="form-page">
+    <div class="bg-animation"></div>
+    <div class="parallax-element parallax-1">💻</div>
+    <div class="parallax-element parallax-2">🧠</div>
+    <div class="parallax-element parallax-3">🧩</div>
+    <header class="header" id="header">
+        <div class="header-content">
+            <a href="index.html" class="logo">Hackathon Buddy</a>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#features">Features</a></li>
+                    <li><a href="#">About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="form-container" id="form-section">
+        <div class="form-card">
+            <form id="hackathonForm">
+                <div class="form-group"><label for="problemStatement">Problem Statement <span class="required">*</span></label><textarea id="problemStatement" name="problemStatement" placeholder="What problem are you trying to solve? Be specific..." required></textarea></div>
+                <div class="form-group"><label for="solution">Rough Idea for a Solution</label><textarea id="solution" name="solution" placeholder="Got any initial ideas? Share your thoughts..."></textarea></div>
+                <div class="team-section">
+                    <div class="team-title">Team Composition</div>
+                    <div class="form-group">
+                        <label>Number of Team Members</label>
+                        <div class="team-size-selector" id="teamSizeSelector"><input type="radio" id="size1" name="teamSize" value="1"><label for="size1">1</label><input type="radio" id="size2" name="teamSize" value="2"><label for="size2">2</label><input type="radio" id="size3" name="teamSize" value="3"><label for="size3">3</label><input type="radio" id="size4" name="teamSize" value="4" checked><label for="size4">4</label><input type="radio" id="size5" name="teamSize" value="5"><label for="size5">5</label><input type="radio" id="size6" name="teamSize" value="6"><label for="size6">6</label></div>
+                    </div>
+                    <div class="team-members" id="teamMembers"></div>
+                </div>
+                <button type="submit" class="generate-btn" id="generateBtn">Generate Ideas 🤖</button>
+            </form>
+        </div>
+    </main>
+    <script src="script.js" defer></script>
+</body>
+</html>
